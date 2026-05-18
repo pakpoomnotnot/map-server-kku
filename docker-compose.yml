@@ -17,7 +17,7 @@ services:
       - ./db:/app/db
       - ./logs:/var/log/ingest
 
-    command: uvicorn app.main:app --host 0.0.0.0 --port 9000
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8080
 
     networks:
       - ingest-network
