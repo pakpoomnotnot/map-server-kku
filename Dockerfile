@@ -35,4 +35,4 @@ echo "Initial ingest completed. Logs will be written to /var/log/ingest/cron.log
 tail -f /var/log/ingest/cron.log\n\
 ' > /entrypoint.sh && chmod +x /entrypoint.sh
 
-CMD ["/entrypoint.sh"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "9000"]
