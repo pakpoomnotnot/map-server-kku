@@ -6,7 +6,7 @@ def load_csv(model: dict, filename: str):
     run_time = parse_run_time(filename)
 
     # insert run
-    run_res = supabase.table("rain_forecast_run").insert({
+    run_res = supabase.table("rain_forecast_run").insert({ 
         "timestep": model["timestep"],
         "resolution": model["resolution"],
         "forecast_horizon": model["forecast_horizon"],
