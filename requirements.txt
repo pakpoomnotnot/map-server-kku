@@ -8,3 +8,4 @@ psycopg2-binary
 requests
 beautifulsoup4
 supabase>=2.0.0
+python-dotenv
